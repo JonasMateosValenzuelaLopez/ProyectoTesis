@@ -30,7 +30,7 @@ La plataforma no procesa pagos: el Tesorero o el Administrador crean los cobros 
 ## Estructura del repositorio
 
 ```text
-FASE 1/, FASE-2/, FASE-3/         Evidencias académicas de cada fase
+FASE-1/, FASE-2/, FASE-3/         Evidencias académicas de cada fase
 FASE-2/Evidencias-Proyecto/Documentación/   Documentación técnica y de la metodología
 FASE-2/Evidencias-Proyecto/Sistema/
 ├── backend/                      API NestJS
@@ -157,9 +157,21 @@ Documentación técnica:
 
 Evidencias académicas:
 
-- [FASE 1](FASE%201): definición del proyecto, objetivos, plan de trabajo y Carta Gantt.
+- [FASE-1](FASE-1): definición del proyecto, objetivos, plan de trabajo y Carta Gantt.
 - [FASE-2](FASE-2): desarrollo del proyecto, avance e informe final.
 - [FASE-3](FASE-3): presentación final, diario de reflexión y autoevaluación.
+
+## Innovación
+
+EntreCasas reúne en una sola plataforma procesos que hoy se reparten entre grupos de mensajería, planillas y avisos en papel, donde la información se pierde, los cobros son poco claros y muchos vecinos no participan. Lo que la hace diferente:
+
+- **Se adapta al tipo de comunidad:** cada villa, condominio o edificio activa solo los módulos que necesita.
+- **Une administración y convivencia:** cobros, reservas y accesos conviven con el Muro Vecinal, el Marketplace y las votaciones.
+- **Una cuenta, varias comunidades:** una persona puede tener distintos cargos y viviendas en más de una comunidad.
+- **Transparencia verificable:** las acciones quedan en una bitácora de auditoría y los egresos sobre un umbral requieren visado del Presidente.
+- **Dos interfaces según el usuario:** un panel web para la gestión y una app móvil para el día a día.
+
+El detalle del problema, la diferenciación y el valor agregado está en el documento de [Innovación](FASE-2/Evidencias-Proyecto/Documentación/12-innovacion.md).
 
 ## Arquitectura
 
